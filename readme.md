@@ -56,7 +56,7 @@ $ cat sobre-mi.md
 
 <img src="https://streak-stats.demolab.com?user=llano99&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b9bb0&stroke=00ff9c33&border=00ff9c" alt="Racha">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=llano99&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" alt="Actividad" width="95%">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=llano99&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" alt="" width="95%">
 
 </div>
 
